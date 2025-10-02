@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+captures/
+dataset/lfw-funneled.tar
